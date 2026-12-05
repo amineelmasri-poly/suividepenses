@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "847493042956",
+    "project_id": "suividepenses-b5c21",
+    "storage_bucket": "suividepenses-b5c21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847493042956:android:9b02fcc7c2ac54b676af29",
+        "android_client_info": {
+          "package_name": "com.example.suividepenses"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoVM13QGE0M8Wy6j3ZqP3b-DGYFtzDjzo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
