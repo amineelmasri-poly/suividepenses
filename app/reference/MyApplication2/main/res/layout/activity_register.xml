@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/backgro">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        tools:context=".InscriptionAvanceActivity">
+
+        <TextView
+            android:id="@+id/insc_tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Page d'Inscription Avancée"
+            android:textColor="#303F9F"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/insc_edt_nom_prenom"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <EditText
+            android:id="@+id/insc_edt_nom_prenom"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:autofillHints="name"
+            android:ems="10"
+            android:hint="Nom et prénom"
+            android:inputType="textPersonName"
+            android:textColor="#303F9F"
+            android:textColorHint="#888888"
+            app:layout_constraintBottom_toTopOf="@+id/insc_edt_email"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_tv_title" />
+
+        <EditText
+            android:id="@+id/insc_edt_email"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:autofillHints="emailAddress"
+            android:ems="10"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textColor="#303F9F"
+            android:textColorHint="#888888"
+            app:layout_constraintBottom_toTopOf="@+id/insc_edt_password"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_edt_nom_prenom" />
+
+        <EditText
+            android:id="@+id/insc_edt_password"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:autofillHints="password"
+            android:ems="10"
+            android:hint="Mot de passe"
+            android:inputType="textPassword"
+            android:textColor="#303F9F"
+            android:textColorHint="#888888"
+            app:layout_constraintBottom_toTopOf="@+id/insc_edt_confirm_password"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_edt_email" />
+
+        <EditText
+            android:id="@+id/insc_edt_confirm_password"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:autofillHints="password"
+            android:ems="10"
+            android:hint="Confirmer le mot de passe"
+            android:inputType="textPassword"
+            android:textColor="#303F9F"
+            android:textColorHint="#888888"
+            app:layout_constraintBottom_toTopOf="@+id/insc_rg_genre"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_edt_password" />
+
+        <RadioGroup
+            android:id="@+id/insc_rg_genre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toTopOf="@+id/insc_sp_ville"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_edt_confirm_password">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="Sexe : "
+                android:textColor="#303F9F"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/insc_rb_homme"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Homme"
+                android:textColor="#303F9F" />
+
+            <RadioButton
+                android:id="@+id/insc_rb_femme"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Femme"
+                android:textColor="#303F9F" />
+        </RadioGroup>
+
+        <Spinner
+            android:id="@+id/insc_sp_ville"
+            android:entries="@array/villes_array"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintBottom_toTopOf="@+id/insc_cb_conditions"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_rg_genre" />
+
+        <CheckBox
+            android:id="@+id/insc_cb_conditions"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="J'accepte les conditions d'utilisation"
+            android:textColor="#303F9F"
+            app:layout_constraintBottom_toTopOf="@+id/insc_btn_s_inscrire"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_sp_ville" />
+
+        <Button
+            android:id="@+id/insc_btn_s_inscrire"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:text="S'inscrire"
+            app:layout_constraintBottom_toTopOf="@+id/insc_btn_annuler"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_cb_conditions" />
+
+        <Button
+            android:id="@+id/insc_btn_annuler"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:text="Annuler"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/insc_btn_s_inscrire" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

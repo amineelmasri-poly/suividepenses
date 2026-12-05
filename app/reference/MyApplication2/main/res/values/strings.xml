@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">tp22</string>
+    <string-array name="villes_array">
+        <item> Selectionner une ville </item>
+        <item> Tunis </item>
+        <item> Souuse </item>
+        <item> Sfax </item>
+    </string-array>
+    <string-array name="parcoursDisponible">
+        <item> DSI </item>
+        <item> RSI </item>
+        <item> SEM </item>
+    </string-array>
+</resources>
